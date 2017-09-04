@@ -1,6 +1,6 @@
 # Programa de escritorio que ayuda a calcular y verificar el CUIL y CUIT
 
-
+![](https://3.bp.blogspot.com/-VzR3k0RFMtA/WaxU3oFiE1I/AAAAAAAAA_c/UTh_LzjmhUwMOXnkDVCMyNqfx4OJAB4FwCLcBGAs/s1600/Software%2Bpara%2Bcalcular%2By%2Bverificar%2Bel%2BCUIL%2By%2BCUIT.png)
 
 Descargas:
 * Descargar el código fuente desde GitHub: https://github.com/carlosprivitera/CUIL-CUIT
